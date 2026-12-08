@@ -97,12 +97,21 @@ namespace DemoLibrary.Tests
 
         }
 
-        /*
-        [Test(Description = "Simple number values should return a correct answer.")]
-        public void Divide_DivideByZero(double x, double y, double expected)
+        [Test(Description = "Business Logic. Divide by zero, expect 0 as a result.")]
+        public void Divide_DivideByZero()
         {
+            // Arrange
+            double expected = 0;
+            double x = 15;
+            double y = 0;
 
-        }*/
+            // Act
+            double actual = CalculatorService.Divide(x, y);
+
+            // Assert
+            Assert.That(actual, Is.EqualTo(expected));
+
+        }
 
     }
 
